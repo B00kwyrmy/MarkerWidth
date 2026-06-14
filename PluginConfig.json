@@ -1,0 +1,10 @@
+{
+  "name": "Marker Size",
+  "desc": "Choose a smaller marker width. Pick a size, then write with the marker — the stroke is re-rendered at that width on screen and in PDF export. Switch pens to return to the native marker size.",
+  "iconPath": "assets/icon.png",
+  "versionName": "1.0.0",
+  "versionCode": "1",
+  "pluginID": "ms01markersize1x",
+  "pluginKey": "MarkerSize",
+  "jsMainPath": "index"
+}
